@@ -1,0 +1,36 @@
+# Python and development environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.coverage*
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.idea/
+.vscode/
+
+# Never check in a real vault, profile, backup or credential
+.obsidian/
+.vaultguard/
+.vg-demo/
+vault/
+backups/
+*.zip
+*.gpg
+*.asc
+*.pem
+*.key
+*.p12
+*.log
+.env
+.env.*
+config.json
+credentials*.json
+client_secret*
+*oauth*.json
+*.conf
